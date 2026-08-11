@@ -1,0 +1,49 @@
+/* 顶部标签已经承担页面定位，内容区不再重复显示大标题栏。 */
+.jeecg-layout .page-heading{display:none!important}
+.jeecg-layout .chat-workspace{height:calc(100vh - 112px)}
+.conversation-actions,.compact-page-tools,.table-toolbar>div,.setting-footer>div{display:flex;align-items:center;gap:8px}
+.conversation-actions .el-button{margin-left:4px}
+.compact-page-tools{margin-bottom:12px}.compact-page-tools .el-alert{flex:1}.compact-page-tools>.el-button{flex:none}
+.toolbar-upload{display:inline-flex;margin-left:0}
+
+/* 操作列始终保持单行，按钮间距按企业表格的紧凑密度处理。 */
+.jeecg-layout .el-table .el-table__body td:last-child .cell{
+  display:flex;
+  align-items:center;
+  flex-wrap:nowrap;
+  white-space:nowrap;
+  padding-left:10px!important;
+  padding-right:10px!important;
+}
+.jeecg-layout .el-table .el-button.is-link{flex:none;padding-left:1px;padding-right:1px;white-space:nowrap}
+.jeecg-layout .el-table .el-button+.el-button{margin-left:5px}
+.jeecg-layout .el-table .el-button .el-icon+span{margin-left:3px}
+
+/* 监控页保留运行状态和刷新操作，去掉重复的大幅标题 Hero。 */
+.jeecg-layout .monitor-hero{
+  min-height:0;
+  margin:0 0 12px;
+  padding:10px 14px;
+  align-items:center;
+  overflow:visible;
+  color:#596579;
+  background:#fff;
+  border:1px solid #e7eaf0;
+  border-radius:2px;
+}
+.jeecg-layout .monitor-hero:after,.jeecg-layout .hero-eyebrow,.jeecg-layout .monitor-hero h1,.jeecg-layout .monitor-hero p{display:none}
+.jeecg-layout .hero-meta{margin:0;color:#7d8797}
+.jeecg-layout .monitor-actions .el-button{color:#526076;border-color:#d9dfe8;background:#fff;backdrop-filter:none}
+.jeecg-layout .monitor-actions .el-button:hover{color:#1677ff;border-color:#91caff;background:#e6f4ff}
+.jeecg-layout .monitor-summary{margin:0 0 14px}
+
+@media(max-width:700px){
+  .jeecg-layout .page-heading{margin-bottom:10px!important}
+  .jeecg-layout .monitor-hero{margin:0 0 10px;padding:9px 10px;display:flex}
+  .jeecg-layout .hero-meta{margin:0;gap:9px;flex-wrap:wrap}
+  .jeecg-layout .monitor-actions{margin:0}
+  .jeecg-layout .monitor-summary{margin:0 0 10px}
+  .jeecg-layout .el-table .el-table__body td:last-child .cell{padding-left:7px!important;padding-right:7px!important}
+  .jeecg-layout .chat-workspace{height:calc(100dvh - 102px)}
+  .compact-page-tools{align-items:stretch;flex-direction:column}.compact-page-tools>.el-button{align-self:flex-end}
+}

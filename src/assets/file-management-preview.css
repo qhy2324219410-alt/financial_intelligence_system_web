@@ -1,0 +1,4 @@
+.file-preview-link{cursor:pointer}
+.file-preview-link:hover b{color:#3971e5}
+.file-preview-link:hover>span{background:#dfeaff;transform:translateY(-1px)}
+.file-preview-link>span{transition:.16s}
