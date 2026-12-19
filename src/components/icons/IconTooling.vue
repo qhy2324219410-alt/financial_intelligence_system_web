@@ -1,5 +1,7 @@
 <!-- This icon is from <https://github.com/Templarian/MaterialDesign>, distributed under Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0) license-->
+<!-- 图标含义：工具链图标（公文包/工具箱造型，来自 Iconify mdi 图标集），用于 TheWelcome 的“Tooling”信息块；保留上方英文版权说明 -->
 <template>
+  <!-- SVG 图标：24x24 尺寸，fill 使用 currentColor 继承文字颜色，aria-hidden="true" 表示纯装饰 -->
   <svg
     xmlns="http://www.w3.org/2000/svg"
     xmlns:xlink="http://www.w3.org/1999/xlink"

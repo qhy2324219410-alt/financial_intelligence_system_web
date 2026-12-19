@@ -1,1 +1,26 @@
-.menu-search{margin-bottom:12px;border-radius:2px!important}.menu-search .el-card__body{padding:16px 18px 0}.menu-search .el-input{width:250px}.menu-table .el-table{--el-table-border-color:#eceef2}.menu-table .menu-name{font-weight:500;color:#303744}.menu-page .el-alert.full{grid-column:1/-1;margin-bottom:12px}
+.menu-search {
+    margin-bottom: 12px;
+    border-radius: 2px !important
+}
+
+.menu-search .el-card__body {
+    padding: 16px 18px 0
+}
+
+.menu-search .el-input {
+    width: 250px
+}
+
+.menu-table .el-table {
+    --el-table-border-color: #eceef2
+}
+
+.menu-table .menu-name {
+    font-weight: 500;
+    color: #303744
+}
+
+.menu-page .el-alert.full {
+    grid-column: 1/-1;
+    margin-bottom: 12px
+}
